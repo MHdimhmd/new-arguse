@@ -1,252 +1,250 @@
-<div align="center">
+ <div align="center">
 
-<img src="resources/logo.svg" width="112" height="112" alt="Argus 标志">
+<img src="resources/logo.svg" width="112" height="112" alt="Argus Logo">
 
 # Argus
 
-**快速、现代、信息丰富的 Windows 任务管理器**
+**A fast, modern, and informative Windows Task Manager**
 
 <!-- languages:start · node scripts/lang-bar.mjs -->
 <p align="center">
-  <a href="#argus"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/zh-CN-active-dark.svg"><img src="docs/images/languages/zh-CN-active-light.svg" alt="简体中文" height="32"></picture></a>
-  <a href="readme/README.zh-TW.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/zh-TW-inactive-dark.svg"><img src="docs/images/languages/zh-TW-inactive-light.svg" alt="繁體中文" height="32"></picture></a>
-  <a href="readme/README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/en-inactive-dark.svg"><img src="docs/images/languages/en-inactive-light.svg" alt="English" height="32"></picture></a>
-  <a href="readme/README.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/es-inactive-dark.svg"><img src="docs/images/languages/es-inactive-light.svg" alt="Español" height="32"></picture></a>
-  <a href="readme/README.de.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/de-inactive-dark.svg"><img src="docs/images/languages/de-inactive-light.svg" alt="Deutsch" height="32"></picture></a>
-  <a href="readme/README.ja.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ja-inactive-dark.svg"><img src="docs/images/languages/ja-inactive-light.svg" alt="日本語" height="32"></picture></a>
-  <a href="readme/README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ko-inactive-dark.svg"><img src="docs/images/languages/ko-inactive-light.svg" alt="한국어" height="32"></picture></a>
-  <br>
-  <a href="readme/README.fr.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/fr-inactive-dark.svg"><img src="docs/images/languages/fr-inactive-light.svg" alt="Français" height="32"></picture></a>
-  <a href="readme/README.ru.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ru-inactive-dark.svg"><img src="docs/images/languages/ru-inactive-light.svg" alt="Русский" height="32"></picture></a>
-  <a href="readme/README.tr.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/tr-inactive-dark.svg"><img src="docs/images/languages/tr-inactive-light.svg" alt="Türkçe" height="32"></picture></a>
-  <a href="readme/README.pt-BR.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/pt-BR-inactive-dark.svg"><img src="docs/images/languages/pt-BR-inactive-light.svg" alt="Português (Brasil)" height="32"></picture></a>
-  <a href="readme/README.uk.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/uk-inactive-dark.svg"><img src="docs/images/languages/uk-inactive-light.svg" alt="Українська" height="32"></picture></a>
-  <a href="readme/README.ar.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ar-inactive-dark.svg"><img src="docs/images/languages/ar-inactive-light.svg" alt="العربية" height="32"></picture></a>
+  <a href="#argus">简体中文</a> ·
+  <a href="readme/README.zh-TW.md">繁體中文</a> ·
+  <a href="readme/README.en.md">English</a> ·
+  <a href="readme/README.es.md">Español</a> ·
+  <a href="readme/README.de.md">Deutsch</a> ·
+  <a href="readme/README.ja.md">日本語</a> ·
+  <a href="readme/README.ko.md">한국어</a> ·
+  <a href="readme/README.fr.md">Français</a> ·
+  <a href="readme/README.ru.md">Русский</a> ·
+  <a href="readme/README.tr.md">Türkçe</a> ·
+  <a href="readme/README.pt-BR.md">Português (Brasil)</a> ·
+  <a href="readme/README.uk.md">Українська</a> ·
+  <a href="readme/README.ar.md">العربية</a>
 </p>
 <!-- languages:end -->
 
-<a href="https://argustask.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/website/zh-CN-dark.svg"><img src="docs/images/website/zh-CN-light.svg" alt="官网与在线体验"></picture></a>
+<a href="https://argustask.com/">Official Website & Online Demo</a>
 
-[![最新版本](https://img.shields.io/github/v/release/Ray-lea/Argus?include_prereleases&sort=semver&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=2f80ed)](https://github.com/Ray-lea/Argus/releases)
-[![下载量](https://img.shields.io/github/downloads/Ray-lea/Argus/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=2ea44f)](https://github.com/Ray-lea/Argus/releases)
-[![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%20%2F%2011%20(x64%20%C2%B7%20ARM64)-0078D4)](#-系统要求)
-[![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-AGPL--3.0--or--later-A42E2B?logo=gnu&logoColor=white)](LICENSE)
-
-<a href="https://trendshift.io/repositories/310031?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-310031" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/310031/daily" alt="Ray-lea/Argus | Trendshift" width="250" height="55"/></a>
-<a href="https://trendshift.io/repositories/310031?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-310031" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/310031/daily?language=Rust" alt="Ray-lea/Argus | Trendshift Rust" width="250" height="55"/></a>
-<a href="https://upstar.dev/r/Ray-lea/Argus"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/Ray-lea/Argus/day/windows-dark.svg"><img alt="Upstar: #1 Riser Of The Day in Windows, December 6, 2026" src="https://upstar.dev/badge/Ray-lea/Argus/day/windows.svg" width="250" height="55"></picture></a>
-
-<!-- sponsors:start · node scripts/sponsors.mjs -->
-<p align="center">
-  <b>赞助商</b> · <a href="mailto:contact@argustask.com">成为赞助商</a>
-  <br>
-  <a href="https://zhenapi.ai/p/argus" target="_blank" rel="sponsored noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/zhenapi-zh-dark.svg"><img src="docs/images/sponsors/zhenapi-zh-light.svg" width="332" height="84" alt="真 API · ZhenAPI — 官方满血大模型 API，透明计费永不过期"></picture></a>
-</p>
-<!-- sponsors:end -->
-
-[特性](#-特性) · [对比](#-与系统任务管理器对比) · [下载](#-下载) · [文档](#-文档) · [交流与反馈](#-交流与反馈)
+[![Latest Release](https://img.shields.io/github/v/release/Ray-lea/Argus?include_prereleases&sort=semver&label=Latest%20Release&color=2f80ed)](https://github.com/Ray-lea/Argus/releases)
+[![Downloads](https://img.shields.io/github/downloads/Ray-lea/Argus/total?label=Downloads&color=2ea44f)](https://github.com/Ray-lea/Argus/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64%20%C2%B7%20ARM64)-0078D4)](#-system-requirements)
+[![License](https://img.shields.io/badge/License-AGPL--3.0--or--later-A42E2B?logo=gnu&logoColor=white)](LICENSE)
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screenshot-dark.png">
-  <img src="docs/images/screenshot-light.png" alt="Argus 进程页，按名称升序排列的应用及其资源占用。上方曲线展示最近一分钟的 CPU、内存、磁盘、网络与 GPU 负载。">
-</picture>
+<p align="center">
+  <a href="https://trendshift.io/repositories/310031?utm_source=trendshift-badge&utm_medium=badge&utm_campaign=badge-trendshift-310031">
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/310031/daily" alt="Ray-lea/Argus | Trendshift" width="250" height="55"/>
+  </a>
+  <a href="https://upstar.dev/r/Ray-lea/Argus">
+    <img src="https://upstar.dev/badge/Ray-lea/Argus/day/windows.svg" alt="Upstar: #1 Riser of the Day in Windows, December 6, 2026" width="250" height="55"/>
+  </a>
+</p>
 
-<br>
+Argus uses Rust to communicate directly with native Windows APIs and builds its interface with native GPUI Kit components. Its charts flow continuously at the display refresh rate. The project is named after Argus Panoptes, the hundred-eyed giant from Greek mythology.
 
-Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。
+## ⚡ Argus vs. Windows Task Manager
 
-## ⚡ 与系统任务管理器对比
-
-| | Argus | 系统任务管理器 |
+| | Argus | Windows Task Manager |
 | --- | --- | --- |
-| 页面切换与排序 | 28–52 ms | 127–871 ms |
-| 冷启动 | 739 ms | 2970 ms |
-| 资源占用的历史 | 默认保留 30 天，可回看任一时刻最忙的进程 | 性能页曲线显示最近 60 秒 |
-| 硬件读数 | CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性 | 不显示 CPU 温度与磁盘健康 |
-| 排查 | 文件占用、端口与连接、资源泄漏提示 | 无；连接与文件句柄需借助资源监视器 |
+| Page switching and sorting | 28–52 ms | 127–871 ms |
+| Cold startup | 739 ms | 2970 ms |
+| Resource history | Retains 30 days by default; lets you inspect the busiest processes at any point in time | Performance charts show the last 60 seconds |
+| Hardware readings | CPU temperature (with kernel sensors enabled), power consumption, disk health and SMART attributes | Does not display CPU temperature or disk health |
+| Troubleshooting | File usage, ports and connections, resource-leak warnings | Not available; connections and file handles require Resource Monitor |
 
-表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见[与系统任务管理器对比](docs/start/comparison.md)。
+The timings represent the median time from clicking (or launching the application for cold-start measurements) until the target window is fully displayed on an idle computer. The difference becomes even greater under load: Windows Task Manager sorting can take 2.5 seconds, while Argus remains under 100 ms.
 
-## ✨ 特性
+See [the full comparison and measurement methodology](docs/start/comparison.md).
 
-<table>
-<tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/processes-zh-CN-dark.svg"><img src="docs/images/features/processes-zh-CN-light.svg" width="390" alt="进程页从按应用视图切换到进程树，再搜索 code，筛选出 Visual Studio Code 及其子进程"></picture><br><b>进程</b>：按应用、进程树、列表或分布查看，支持按多个字段组合搜索、按用户名等列排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程），并在名称旁标出 32 位、未签名、未响应与疑似资源泄漏的程序。</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/performance-zh-CN-dark.svg"><img src="docs/images/features/performance-zh-CN-light.svg" width="390" alt="性能页显示 CPU 利用率、速度、温度与功耗，以及每个性能核与能效核的曲线"></picture><br><b>性能</b>：CPU 各核心负载、频率、温度与功耗，网络速率、NPU 利用率，以及内存、磁盘（SMART）与显卡详情</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/history-zh-CN-dark.svg"><img src="docs/images/features/history-zh-CN-light.svg" width="390" alt="在历史页的时间范围列表中选择 3 天，再先后单击曲线上的两个时段，下方列出各时段最忙的进程"></picture><br><b>历史回溯</b>：选择时间范围后单击曲线上的任意时刻，查看当时最忙的进程</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/files-zh-CN-dark.svg"><img src="docs/images/features/files-zh-CN-light.svg" width="390" alt="将表格文件拖入窗口后，对话框列出占用它的 Excel 与资源管理器，并结束其中一个进程"></picture><br><b>文件占用</b>：将文件或文件夹拖入窗口，列出占用它的进程</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/rules-zh-CN-dark.svg"><img src="docs/images/features/rules-zh-CN-light.svg" width="390" alt="右键单击 HandBrake，将优先级设为低，再开启效率模式"></picture><br><b>右键调整</b>：设置优先级或开启效率模式。可用<a href="docs/guide/settings/rules.md">进程规则</a>在每次启动时自动设置 CPU 核心及 CPU、I/O 和内存优先级</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/ports-zh-CN-dark.svg"><img src="docs/images/features/ports-zh-CN-light.svg" width="390" alt="在连接页搜索 8080，找到监听该端口与连接该端口的进程，并断开连接"></picture><br><b>连接与端口</b>：按端口查找连接及所属进程，可直接断开</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/ai-zh-CN-dark.svg"><img src="docs/images/features/ai-zh-CN-light.svg" width="806" alt="AI 客户端询问昨天下午电脑为何变卡，经 MCP 调用 Argus 的两个工具后作答；旁边的 Argus 历史页标出 15:05–15:20，并列出这段时间最忙的进程"></picture><br><b>AI 访问</b>：本机的 AI 客户端可通过 MCP 只读查询进程、性能、历史记录、服务与启动项，默认关闭（<a href="docs/guide/settings/ai-access.md">使用说明</a>）</td>
-</tr>
-</table>
+## ✨ Features
 
-<table>
-<tr>
-<td width="50%" valign="top"><b>服务与启动项</b><br>启停、删除服务，修改启动类型；启用、禁用或删除启动项。启动页包含非系统计划任务，可按位置筛选。</td>
-<td width="50%" valign="top"><b>托盘与监控</b><br>托盘图标可显示 CPU、内存、GPU、显存、磁盘活动时间或 NPU。桌面监控与任务栏监控可在预览上拖动读数分组，并更换样式、图形、颜色与间距。<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd> 随时显示或隐藏窗口</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>替换任务管理器</b><br>可<a href="docs/architecture/task-manager.md">替换系统任务管理器</a>并响应 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Esc</kbd>；可运行新任务、重新启动资源管理器。运行新任务时可选择五种运行身份。</td>
-<td width="50%" valign="top"><b>外观与语言</b><br>Mica 材质跟随系统强调色与深浅主题。内置 15 种界面语言，支持从文件加载<a href="docs/guide/settings/language-plugins.md">语言插件</a>。</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>应用内更新</b><br>可选稳定版或测试版，查看更新说明。后台下载支持自动选择线路、仅用官方镜像和断点续传。</td>
-<td width="50%" valign="top"><b>权限与隐私</b><br>标准权限即可查看全部进程；特权服务与管理员运行可按需开启。不含使用遥测与自动崩溃上报（<a href="PRIVACY.md#简体中文">隐私策略</a>）</td>
-</tr>
-</table>
+### Processes
+View processes by application, process tree, list, or distribution. Search across multiple fields, sort by columns such as username, and terminate entire process trees. Select multiple processes to terminate them in bulk or adjust their priority and CPU affinity. Inspect process handles, modules, and threads. The interface also identifies 32-bit, unsigned, unresponsive, and potentially resource-leaking applications.
 
-<sub>以上为示意动画，可在 [官方网站](https://argustask.com/) 直接交互体验。</sub>
+### Performance
+Monitor CPU core utilization, frequency, temperature, and power consumption, as well as network speed, NPU utilization, memory, disk SMART information, and GPU details.
 
-## 📦 下载
+### Historical Insights
+Choose a time range and click any point on the charts to see which processes were consuming the most resources at that moment.
+
+### File Usage
+Drag a file or folder into the window to identify the processes currently using it.
+
+### Context Menu Controls
+Change process priority or enable Efficiency Mode from the context menu. Use [process rules](docs/guide/settings/rules.md) to automatically configure CPU affinity and CPU, I/O, and memory priorities whenever a process starts.
+
+### Connections and Ports
+Search by port to find network connections and their associated processes. Connections can be disconnected directly.
+
+### AI Access
+Local AI clients can use MCP to read process information, performance data, historical records, services, and startup entries. This feature is disabled by default. See the [usage guide](docs/guide/settings/ai-access.md).
+
+### Services and Startup Items
+Start, stop, or delete services and change their startup type. Enable, disable, or remove startup items. The startup page also includes non-system scheduled tasks and supports filtering by location.
+
+### System Tray and Monitoring
+The system tray icon can display CPU, memory, GPU, VRAM, disk activity, or NPU usage.
+
+Desktop and taskbar monitors let you drag reading groups in the preview and customize their styles, graphs, colors, and spacing.
+
+Press `Ctrl` + `Alt` + `Esc` to show or hide the window at any time.
+
+### Replace Windows Task Manager
+Optionally [replace Windows Task Manager](docs/architecture/task-manager.md) and respond to `Ctrl` + `Shift` + `Esc`. You can also run new tasks and restart Windows Explorer. When running a new task, you can choose from five execution identities.
+
+### Appearance and Languages
+Mica materials follow the system accent color and light/dark theme. Argus includes 15 interface languages and supports loading [language plugins](docs/guide/settings/language-plugins.md) from files.
+
+### In-App Updates
+Choose between stable and preview releases and view release notes. Background downloads support automatic mirror selection, official mirrors only, and resumable downloads.
+
+### Permissions and Privacy
+Standard permissions are sufficient to view all processes. Privileged services and administrator execution can be enabled when needed.
+
+Argus does not include usage telemetry or automatic crash reporting. See the [Privacy Policy](PRIVACY.md#english).
+
+<sub>The demonstrations above are illustrative animations. You can interact with the live demos on the [official website](https://argustask.com/).</sub>
+
+## 📦 Download
 
 > [!IMPORTANT]
-> 从 v0.7.0 或更早版本升级时，请先手动下载并运行 [v0.9.2](https://github.com/Ray-lea/Argus/releases/tag/v0.9.2)，再升级到最新版。使用安装版时，请先完成 v0.9.2 的安装并启动一次。
+> When upgrading from v0.7.0 or earlier, manually download and run [v0.9.2](https://github.com/Ray-lea/Argus/releases/tag/v0.9.2) first, then upgrade to the latest version. If you use the installer edition, complete the v0.9.2 installation and launch it once before upgrading.
 
-从 [GitHub Releases](https://github.com/Ray-lea/Argus/releases/latest) 或[官网下载页](https://argustask.com/download/)获取最新版。
+Download the latest version from [GitHub Releases](https://github.com/Ray-lea/Argus/releases/latest) or the [official download page](https://argustask.com/download/).
 
-[**argustask.com**](https://argustask.com/) 是唯一官网，没有其他域名，也未与任何第三方网站合作分发。
+[**argustask.com**](https://argustask.com/) is the only official website. There are no other official domains, and Argus does not cooperate with third-party distribution websites.
 
-<a id="code-signing-policy"></a>
+For differences between the installer and portable editions, download verification, and update instructions, see [Installation and Updates](docs/start/install.md).
 
-安装版与免安装版的区别、下载校验与更新方法见[安装与更新](docs/start/install.md)。
+## 🔒 Privacy Policy
 
-## 🔒 隐私政策
+Argus processes process, hardware, network connection, and resource usage data locally on your computer. Settings, historical records, and diagnostic logs are stored locally.
 
-Argus 在本机处理进程、硬件、网络连接与资源占用数据。设置、历史记录和诊断日志保存在本机。Argus 不含使用行为遥测、广告追踪或自动崩溃上报。
+Argus does not include usage telemetry, advertising tracking, or automatic crash reporting.
 
-自动更新、驱动下载、外部服务与反馈涉及的数据处理方式见[隐私政策](PRIVACY.md#简体中文)（[English](PRIVACY.md#english)）。
+For details about data handling involving automatic updates, driver downloads, external services, and feedback, see the [Privacy Policy](PRIVACY.md#english).
 
-## 💻 系统要求
+## 💻 System Requirements
 
-- **操作系统**：Windows 10 22H2（内部版本 19045）及以上版本（含 Windows 11），支持 x64 与 ARM64 架构
-- **图形**：支持 DirectX 11 的图形设备与驱动
+- **Operating System:** Windows 10 22H2 (Build 19045) or later, including Windows 11. Supports x64 and ARM64 architectures.
+- **Graphics:** A graphics device and driver supporting DirectX 11.
 
-已验证的系统版本、功能差异与权限要求详见[兼容范围](docs/guide/hardware-data.md#系统兼容范围)。
+See [Hardware Data and Compatibility](docs/guide/hardware-data.md#system-compatibility) for verified Windows versions, feature differences, and permission requirements.
 
-## 🔑 快捷键
+## 🔑 Keyboard Shortcuts
 
-| 操作 | 按键 |
+| Action | Shortcut |
 | --- | --- |
-| 切换页面 | <kbd>Ctrl</kbd>+<kbd>1</kbd> … <kbd>Ctrl</kbd>+<kbd>9</kbd> |
-| 下一个 / 上一个页面 | <kbd>Ctrl</kbd>+<kbd>Tab</kbd> / <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd> |
-| 搜索 | <kbd>Ctrl</kbd>+<kbd>F</kbd> 或 <kbd>/</kbd> |
-| 运行新任务 | <kbd>Ctrl</kbd>+<kbd>N</kbd>（输入文字时不生效） |
-| 临时暂停刷新 | 按住 <kbd>Ctrl</kbd>，松开后恢复（进程页、性能页） |
-| 打开详细信息 | <kbd>Enter</kbd> |
-| 结束进程 | <kbd>Alt</kbd>+<kbd>E</kbd> 或 <kbd>Delete</kbd>（<kbd>Shift</kbd>+<kbd>Delete</kbd> 跳过确认） |
-| 显示或隐藏窗口（全局） | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd> |
+| Switch pages | `Ctrl` + `1` … `Ctrl` + `9` |
+| Next / Previous page | `Ctrl` + `Tab` / `Ctrl` + `Shift` + `Tab` |
+| Search | `Ctrl` + `F` or `/` |
+| Run a new task | `Ctrl` + `N` (not available while typing in a text field) |
+| Temporarily pause refreshing | Hold `Ctrl`; release to resume (Processes and Performance pages) |
+| Open details | `Enter` |
+| Terminate process | `Alt` + `E` or `Delete` (`Shift` + `Delete` skips confirmation) |
+| Show or hide window globally | `Ctrl` + `Alt` + `Esc` |
 
-完整按键列表可在“设置 → 快捷键 → 查看快捷键”中查看，更多操作说明请参阅[使用指南](docs/guide/README.md)。
+For the complete shortcut list, open **Settings → Keyboard Shortcuts → View Shortcuts**. For more operational details, see the [User Guide](docs/guide/README.md).
 
-## 📚 文档
+## 📚 Documentation
 
-除仓库内文档外，亦可浏览[在线文档](https://argustask.com/docs/)（含稳定版与开发版）。
+In addition to the documentation included in the repository, you can browse the [online documentation](https://argustask.com/docs/), which covers both stable and development versions.
 
-| 文档 | 内容概览 |
+| Document | Overview |
 | --- | --- |
-| [入门](docs/start/quick-start.md) | 快速入门、Argus 简介、安装与更新、与系统任务管理器的对比 |
-| [使用指南](docs/guide/README.md) | 界面与操作、后台常驻与快捷键、设置说明、硬件数据的来源与限制 |
-| [开发指南](docs/development/README.md) | 开发环境与命令、构建与缓存机制、性能基线与测量方法 |
-| [架构](docs/architecture/README.md) | 系统分层与数据流、技术栈选型、各模块职责 |
-| [设计](docs/design/README.md) | 设计原则、曲线动画实现、窗口外观与材质 |
-| [不在计划内的需求](docs/not-planned.md) | 已评估且不纳入规划的需求 |
-| [已知问题](docs/known-issues.md) | 当前版本的已知限制 |
-| [更新日志](changelog/zh-CN.md) | 历次版本的详细变更 |
+| [Getting Started](docs/start/quick-start.md) | Quick start, Argus overview, installation and updates, comparison with Windows Task Manager |
+| [User Guide](docs/guide/README.md) | Interface and controls, background operation and shortcuts, settings, hardware data sources and limitations |
+| [Development Guide](docs/development/README.md) | Development environment and commands, build and cache mechanisms, performance baselines and measurement methods |
+| [Architecture](docs/architecture/README.md) | System layers and data flow, technology choices, module responsibilities |
+| [Design](docs/design/README.md) | Design principles, chart animation implementation, window appearance and materials |
+| [Not Planned](docs/not-planned.md) | Requests that have been evaluated and excluded from the roadmap |
+| [Known Issues](docs/known-issues.md) | Current known limitations |
+| [Changelog](changelog/en.md) | Detailed changes across releases |
 
-## 💬 交流与反馈
+## 💬 Community and Feedback
 
-[![GitHub 讨论区](https://img.shields.io/badge/GitHub-%E8%AE%A8%E8%AE%BA%E5%8C%BA-181717?logo=github&logoColor=white)](https://github.com/Ray-lea/Argus/discussions) [![官方 Discord 服务器](https://img.shields.io/badge/Discord-Argus-5865F2?logo=discord&logoColor=white)](https://discord.gg/DUJzvrTNDq) [![QQ 群 1102367945](https://img.shields.io/badge/QQ%20%E7%BE%A4-1102367945-12B7F5?logo=qq&logoColor=white)](https://qm.qq.com/q/vDZcqepGZU) [![Telegram 频道 @argustask](https://img.shields.io/badge/Telegram-%40argustask-26A5E4?logo=telegram&logoColor=white)](https://t.me/argustask)
+- [GitHub Discussions](https://github.com/Ray-lea/Argus/discussions)
+- [Official Discord Server](https://discord.gg/DUJzvrTNDq)
+- [QQ Group 1102367945](https://qm.qq.com/q/vDZcqepGZU)
+- [Telegram Channel @argustask](https://t.me/argustask)
 
-使用问题可在 [GitHub 讨论区](https://github.com/Ray-lea/Argus/discussions/categories/q-a)提问。也欢迎加入[官方 Discord 服务器](https://discord.gg/DUJzvrTNDq)或 QQ 群反馈问题、提出建议与交流使用心得，或加入 Telegram 频道获取版本更新与项目动态。这三个入口也可在应用内“关于”页（加入服务器、加入 QQ 群、加入频道）打开。
+For usage questions, visit [GitHub Discussions — Q&A](https://github.com/Ray-lea/Argus/discussions/categories/q-a).
 
-## 🔧 从源码构建
+You are also welcome to join the official Discord server or QQ group to report issues, suggest improvements, and share your experience. Join the Telegram channel for release announcements and project updates.
 
-构建前需准备以下环境：
+These links are also available from the application's **About** page.
 
-- Rust `stable-x86_64-pc-windows-msvc` 或 `stable-aarch64-pc-windows-msvc` 工具链（1.100.0 及以上）
-- Node.js 26.15.0 及以上的 26.x 版本（亦支持 24.24.0 及以上的 24.x LTS）与 pnpm 12.30.1
-- Visual Studio Build Tools（勾选“使用 C++ 的桌面开发”工作负载）
+## 🔧 Building from Source
 
-在仓库根目录下使用 PowerShell 运行：
+Before building, prepare the following environment:
+
+- Rust `stable-x86_64-pc-windows-msvc` or `stable-aarch64-pc-windows-msvc` toolchain (version 1.100.0 or later)
+- Node.js 26.15.0 or later in the 26.x series (or 24.24.0 or later in the 24.x LTS series), and pnpm 12.30.1
+- Visual Studio Build Tools with the **Desktop development with C++** workload installed
+
+From the repository root, run the following commands in PowerShell:
 
 ```powershell
-.\start.bat           # 开发模式：Rust 与资源文件修改后自动编译并重启，编译失败时保留当前实例
-.\start.bat build     # 发布构建：生成 target\release\argus.exe
+.\start.bat           # Development mode: automatically rebuilds and restarts after Rust or resource changes; keeps the current instance if compilation fails
+.\start.bat build     # Release build: generates target\release\argus.exe
 ```
 
-代码检查、打包安装程序与清理缓存等更多命令，请参阅[开发指南](docs/development/README.md)。
+For additional commands covering code checks, installer packaging, and cache cleanup, see the [Development Guide](docs/development/README.md).
 
-## 🤝 参与贡献
+## 🤝 Contributing
 
-欢迎提交问题与拉取请求，参与前请先阅读[贡献指南](.github/CONTRIBUTING.md)。安全漏洞请按[安全策略](.github/SECURITY.md)私下报告。
+Contributions through issues and pull requests are welcome.
 
-## 🧭 路线图
+Before contributing, please read the [Contributing Guide](.github/CONTRIBUTING.md).
 
-已发布的变化见[更新日志](changelog/zh-CN.md)，后续计划见[路线图](docs/roadmap.md)，不纳入规划的需求见[不在计划内的需求](docs/not-planned.md)。当前工作包括以下两项。
+Report security vulnerabilities privately according to the [Security Policy](.github/SECURITY.md).
 
-- [ ] **硬件传感器扩展**：基于官方 PawnIO 驱动持续扩大消费级硬件的传感器覆盖范围（当前支持见[支持的硬件](docs/guide/hardware-support/supported.md)）
-- [ ] **快捷键扩展**：区分左右修饰键，支持仅由修饰键或两个普通键组成的组合
+## 🧭 Roadmap
 
-## 🙏 致谢
+Released changes are listed in the [Changelog](changelog/en.md). Future plans are available in the [Roadmap](docs/roadmap.md), and excluded requests are documented in [Not Planned](docs/not-planned.md).
 
-Argus 构建于以下开源项目之上，谨致谢忱：
+Current work includes:
 
-| 项目 | 用途 |
+- [ ] **Expanded Hardware Sensor Support:** Continue expanding consumer hardware sensor coverage using the official PawnIO driver. See [Supported Hardware](docs/guide/hardware-support/supported.md) for current support.
+- [ ] **Expanded Keyboard Shortcuts:** Distinguish left and right modifier keys and support combinations consisting only of modifier keys or two regular keys.
+
+## 🙏 Acknowledgements
+
+Argus is built on the following open-source projects:
+
+| Project | Purpose |
 | --- | --- |
-| [GPUI Kit](https://gpui-kit.com/) | 原生桌面组件、窗口、表格与曲线 |
-| [windows-rs](https://github.com/microsoft/windows-rs) | Windows 原生接口的 Rust 绑定 |
-| [Biome](https://biomejs.dev/)、[NSIS](https://nsis.sourceforge.io/) | 开发检查与 Windows 打包 |
-| [serde](https://serde.rs/)、[reqwest](https://github.com/seanmonstar/reqwest) 等 Rust crate | 序列化、网络请求等基础功能 |
-| [PawnIO](https://pawnio.eu/)、[PawnIO.Modules](https://github.com/namazso/PawnIO.Modules) | 可选内核传感器所用的签名驱动与采集模块 |
-| [ZenStates-Core](https://github.com/irusanov/ZenStates-Core)、[LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)、[GNR-SMU](https://github.com/Kyworn/gnr-smu) | AMD SMU 表等 CPU 寄存器布局参考 |
-| [Intel IGCL](https://github.com/intel/drivers.gpu.control-library)、[AMD ADL](https://github.com/GPUOpen-LibrariesAndSDKs/display-library) | 显卡遥测接口 |
+| [GPUI Kit](https://gpui-kit.com/) | Native desktop components, windows, tables, and charts |
+| [windows-rs](https://github.com/microsoft/windows-rs) | Rust bindings for native Windows APIs |
+| [Biome](https://biomejs.dev/), [NSIS](https://nsis.sourceforge.io/) | Development checks and Windows packaging |
+| [serde](https://serde.rs/), [reqwest](https://github.com/seanmonstar/reqwest), and other Rust crates | Serialization, network requests, and other foundational functionality |
+| [PawnIO](https://pawnio.eu/), [PawnIO.Modules](https://github.com/namazso/PawnIO.Modules) | Signed driver and collection modules for optional kernel sensors |
+| [ZenStates-Core](https://github.com/irusanov/ZenStates-Core), [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), [GNR-SMU](https://github.com/Kyworn/gnr-smu) | References for CPU register layouts, including AMD SMU tables |
+| [Intel IGCL](https://github.com/intel/drivers.gpu.control-library), [AMD ADL](https://github.com/GPUOpen-LibrariesAndSDKs/display-library) | GPU telemetry interfaces |
 
-全部第三方组件及其许可证声明见 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)。
+See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) for the complete list of third-party components and their license notices.
 
-感谢 [LINUX DO](https://linux.do/) 社区的支持。
+Thanks to the [LINUX DO](https://linux.do/) community for its support.
 
-<!-- supporters:start · node scripts/supporters.mjs -->
-<p align="center">
-  <a href="https://github.com/bronyaicu" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/supporters/bronyaicu-zh-CN-dark.svg"><img src="docs/images/supporters/bronyaicu-zh-CN-light.svg" width="720" alt="项目支持 &amp; 特别致谢：bronyaicu"></picture></a>
-</p>
-<!-- supporters:end -->
+## ⭐ Star History and Recognition
 
-## ⭐ Star 趋势与认可
-
-如果 Argus 对日常使用有所帮助，欢迎在 GitHub 上点亮 Star。这是对项目最直接的支持，也能让更多人发现它。
+If Argus is useful in your daily workflow, consider giving the project a Star on GitHub. It is one of the most direct ways to support the project and help others discover it.
 
 <a href="https://www.star-history.com/#Ray-lea/Argus&Date">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Ray-lea/Argus&type=Date&theme=dark">
-    <img src="https://api.star-history.com/svg?repos=Ray-lea/Argus&type=Date" alt="Argus 的 Star 数量变化">
+    <img src="https://api.star-history.com/svg?repos=Ray-lea/Argus&type=Date" alt="Argus Star History">
   </picture>
 </a>
 
-入选 [GPUI Kit 官方精选应用](https://gpui-kit.com/zh-CN/apps/)，并收录于阮一峰[《科技爱好者周刊》第 422 期](https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)。
+Argus has been selected for the [GPUI Kit official featured apps](https://gpui-kit.com/zh-CN/apps/) and was featured in Issue 422 of [Ruanyifeng's Technology Enthusiasts Weekly](https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html).
 
-<a href="https://next.ossinsight.io/widgets/official/compose-recent-active-contributors?repo_id=1415551131&limit=30" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-recent-active-contributors/thumbnail.png?repo_id=1415551131&limit=30&image_size=auto&color_scheme=dark" width="655" height="auto">
-    <img alt="Active Contributors of Ray-lea/Argus - Last 28 days" src="https://next.ossinsight.io/widgets/official/compose-recent-active-contributors/thumbnail.png?repo_id=1415551131&limit=30&image_size=auto&color_scheme=light" width="655" height="auto">
-  </picture>
-</a>
+## 📄 License
 
-<!-- Made with [OSS Insight](https://ossinsight.io/) -->
-
-## 📄 许可证
-
-Argus 是自由软件，依据 [GNU Affero General Public License](LICENSE) 第 3 版或任何更高版本（`AGPL-3.0-or-later`）发布。
+Argus is free software released under version 3 of the [GNU Affero General Public License](LICENSE), or any later version (`AGPL-3.0-or-later`).
 
 <div align="center">
-<br>
-<sub>Argus · Windows 任务管理器 · © 2026 Argus contributors</sub>
+  <sub>Argus · Windows Task Manager · © 2026 Argus contributors</sub>
 </div>
