@@ -1107,9 +1107,13 @@ impl PlatformWindow for WindowsWindow {
                 use std::sync::atomic::Ordering;
                 let blur = ARGUS_BACKDROP_BLUR.load(Ordering::Acquire);
                 let darkness = ARGUS_BACKDROP_DARKNESS.load(Ordering::Acquire);
-                // ACCENT_ENABLE_BLURBEHIND (3) is the softer material;
-                // ACCENT_ENABLE_ACRYLICBLURBEHIND (4) is the stronger one.
-                let state = if blur == 1 { 3 } else { 4 };
+                // Acrylic can make window movement visibly lag on Windows 10.
+                // Keep Windows 10 on BlurBehind; reserve Acrylic for Windows 11.
+                let state = if build_number >= 22000 && blur >= 2 {
+                    4 // ACCENT_ENABLE_ACRYLICBLURBEHIND
+                } else {
+                    3 // ACCENT_ENABLE_BLURBEHIND
+                };
                 let alpha = (u16::from(darkness) * 255 / 100) as u8;
                 set_window_composition_attribute(
                     hwnd,

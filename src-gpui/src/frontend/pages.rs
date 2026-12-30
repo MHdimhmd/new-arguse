@@ -659,6 +659,7 @@ impl Desktop {
                 return;
             }
             appearance::BACKDROP_BLUR => {
+                let was_enabled = appearance::backdrop_blur(&self.prefs) > 0;
                 let blur = value
                     .as_u64()
                     .unwrap_or(u64::from(appearance::BACKDROP_BLUR_DEFAULT))
@@ -667,6 +668,11 @@ impl Desktop {
                 let darkness = appearance::backdrop_darkness(&self.prefs);
                 #[cfg(target_os = "windows")]
                 crate::platform::apply_backdrop(window, blur, darkness);
+                // Rebuild theme/surface opacity only when crossing Off <-> On.
+                if was_enabled != (blur > 0) {
+                    self.set_theme(self.nav.palette.dark, window, cx);
+                    window.refresh();
+                }
                 cx.notify();
                 return;
             }

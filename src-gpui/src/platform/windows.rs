@@ -130,11 +130,16 @@ pub(crate) fn keep_on_top(host: &Host, on: bool) {
         );
     }
 }
+// The theme and root surface must be opaque whenever the user disables
+// the backdrop, even on systems that support translucent materials.
+static BACKDROP_ENABLED: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(true);
+
 /// Applies the user's backdrop material and tint to the main window.
-/// Windows exposes blur as native materials rather than an arbitrary radius;
-/// level 1 selects the lighter blur and level 2 selects Acrylic.
+/// Windows exposes blur as native materials rather than an arbitrary radius.
 pub(crate) fn apply_backdrop(window: &Window, blur: u8, darkness: u8) {
+    BACKDROP_ENABLED.store(blur > 0, std::sync::atomic::Ordering::Release);
     if !crate::shell::supports_acrylic() {
+        window.set_background_appearance(WindowBackgroundAppearance::Opaque);
         return;
     }
     gpui_windows::set_argus_backdrop(blur, darkness);
@@ -196,7 +201,8 @@ pub(crate) fn supports_acrylic() -> bool {
     crate::shell::supports_acrylic()
 }
 pub(crate) fn supports_translucency() -> bool {
-    supports_backdrop() || supports_acrylic()
+    BACKDROP_ENABLED.load(std::sync::atomic::Ordering::Acquire)
+        && (supports_backdrop() || supports_acrylic())
 }
 pub(crate) fn is_dark(theme: crate::settings::Theme) -> bool {
     crate::shell::dark(theme)

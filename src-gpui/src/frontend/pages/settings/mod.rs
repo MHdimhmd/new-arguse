@@ -295,12 +295,7 @@ impl Desktop {
                     Some(usize::from(blur)),
                     false,
                     move |this, index, window, cx| {
-                        this.preference(
-                            appearance::BACKDROP_BLUR,
-                            json!(index as u8),
-                            window,
-                            cx,
-                        );
+                        this.preference(appearance::BACKDROP_BLUR, json!(index as u8), window, cx);
                     },
                     cx,
                 );
